@@ -41,6 +41,9 @@
   "dotrino": {
     "site": "inspector",
     "dist": "landing",
-    "build": "true"
+    "build": "true",
+    "release": {
+      "check": "npm ci && npm run build && npm run type-check && npm test && npx --yes @dotrino/roadmap@latest check"
+    }
   }
 }
