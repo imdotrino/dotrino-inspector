@@ -4,6 +4,12 @@ Te enseña qué credenciales tienes guardadas en claro en tu máquina —contras
 `.env`, llaves SSH sin frase, tokens en el historial de la terminal— y te dice cómo
 protegerlas con tu bóveda sin que se te caiga nada por el camino.
 
+Los paquetes `@dotrino/*` no están en npmjs: salen del registro de Dotrino. Díselo a npm una vez por máquina:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```sh
 npx @dotrino/inspector            # abre la UI en tu escritorio
 npx @dotrino/inspector --print    # el informe por la terminal
